@@ -1,0 +1,3 @@
+projeto vai buscar integrar uma linha de busca de plantas
+ medicinais e para alimentação conforme a necessidade da busca.
+ professo_pablo_tessmann
