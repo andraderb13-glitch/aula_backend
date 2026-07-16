@@ -1,6 +1,8 @@
-﻿class Program
+﻿using System;
+
+class Program
 {
-    static void Main()
+    static void Executar()
     {
         Console.WriteLine("Por favor, diga seu nome: ");
         string nome = Console.ReadLine();
@@ -27,3 +29,5 @@
         }
     }
 }
+
+
